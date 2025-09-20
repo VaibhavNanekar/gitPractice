@@ -7,6 +7,10 @@ import org.springframework.web.bind.annotation.RestController;
 public class GreatingController {
     @GetMapping("/printMessage")
     public String printMessage(){
-        return "Hello Vaibhav";
+        return "Hello Vaibhav!!!";
+    }
+    @GetMapping("/do")
+    public String doMessage(){
+        return "Do Git Practice!!!";
     }
 }
